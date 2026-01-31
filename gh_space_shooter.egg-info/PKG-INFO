@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: gh-space-shooter
+Version: 0.1.0
+Summary: Turn your GitHub contribution graph into a space shooter GIF
+Requires-Python: >=3.10
+Requires-Dist: requests
+Requires-Dist: pillow
